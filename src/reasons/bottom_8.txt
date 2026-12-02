@@ -1,0 +1,24 @@
+# Důvody doplněné při aktualizaci 2. 12. 2026 (enemy|pick|proč)
+Annie|Yunara|Kituje ji z range a Annie se k ní bez flashe nedostane.
+Azir|Jhin|Má dlouhý range a W root ho chytí.
+Brand|Smolder|Kituje ho a v late game ho přeroste.
+Corki|Karthus|Pokuje ho z Q a R ho popraví.
+Ekko|Yasuo|Wind Wall zastaví jeho Q a Yasuo ho zblízka rozseká.
+Fiora|Xayah|Root z pírek zastaví její all-in a R jí dá uhnout z výpadu.
+Galio|Jhin|Má dlouhý range a Galio se k němu nedostane.
+Heimerdinger|Jhin|Má dlouhý range a čtvrtá rána rozbije jeho věže.
+Hwei|Yasuo|Wind Wall zastaví jeho skillshoty a Yasuo ho rozseká.
+Irelia|Xayah|Root z pírek zastaví její all-in a R vykryje burst.
+Kog'Maw|Xayah|Root z pírek ho chytí a Kog'Maw nemá únik.
+Mordekaiser|Kai'Sa|Kituje ho a R jí dá útěk z jeho R.
+Pantheon|Jinx|Kituje ho z range a E chompers ho chytí.
+Qiyana|Caitlyn|Má dlouhý range a pasti ji chytí.
+Riven|Corki|Kituje ji a skok z W jí uteče.
+Shen|Kai'Sa|Kituje ho a v late game ho přeroste.
+Sion|Kai'Sa|Kituje ho a R jí dá útěk z jeho R.
+Tahm Kench|Vayne|W s true damagem ho rozloží a condemn ho odhodí.
+Vex|Kalista|Je mobilnější a Vex ji nechytí.
+Vladimir|Xayah|Root z pírek ho chytí a Vladimir nemá jak uhnout.
+Yone|Xayah|Root z pírek zastaví jeho all-in a R vykryje burst.
+Zed|Xayah|R vykryje jeho burst a root z pírek ho zastaví.
+Zyra|Jhin|Má dlouhý range a W root ji chytí.

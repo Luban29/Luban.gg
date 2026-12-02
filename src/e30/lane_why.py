@@ -51,6 +51,7 @@ LANE_WHY = {
     ("top", "Yone"): "E ho po all-inu vrátí zpátky a Q3 s R chytí víc cílů.",
     ("top", "Yorick"): "Ghoulové a Maiden tlačí lajnu a dávají silný splitpush.",
     ("top", "Zaahen"): "Silný early duel se sustainem, W přitáhne a pasiv mu dává druhý život.",
+    ("jungle", "Zaahen"): "Silné duely v jungli se sustainem, W přitáhne cíl a pasiv mu dává druhý život.",
 
     ("jungle", "Amumu"): "Bandáž z Q dává jistý engage a R ovládne celý teamfight.",
     ("jungle", "Bel'Veth"): "Škáluje attack speedem, vyhrává dlouhé duely a skirmishe.",
@@ -151,6 +152,7 @@ LANE_WHY = {
     ("bottom", "Corki"): "Magic damage z poke a balíček s Valkyrií na engage.",
     ("bottom", "Draven"): "Chytané sekyry dávají obrovský early damage.",
     ("bottom", "Ezreal"): "Bezpečný poke s Q a blink z E na útěk.",
+    ("mid", "Ezreal"): "Poke s Q z bezpečné vzdálenosti a blink z E na útěk před ganky.",
     ("bottom", "Jhin"): "Čtvrtá rána krituje, W rootne a R střílí z dálky.",
     ("bottom", "Jinx"): "Škáluje, raketomet dává range a po killech zrychlí.",
     ("bottom", "Kai'Sa"): "Evoluce abilit a R jí dává dive na cíl.",
@@ -177,6 +179,7 @@ LANE_WHY = {
     ("bottom", "Ziggs"): "Pokuje z dálky a ničí věže.",
 
     ("support", "Alistar"): "Kombo W+Q dává engage a R tlumí damage.",
+    ("support", "Galio"): "Taunt z E a W na engage, magic štít chrání před pokem a R přiletí pomoct.",
     ("support", "Amumu"): "Q dává engage a R chytí celý tým.",
     ("support", "Bard"): "Roamuje, Q omráčí o zeď a R zastaví čas.",
     ("support", "Blitzcrank"): "Hook vytáhne cíl a E ho vyhodí do vzduchu.",
@@ -216,5 +219,6 @@ LANE_WHY = {
     ("support", "Zyra"): "Rostliny pokují, root z E chytí cíl.",
     ("top", "Trundle"): "Pilíř z E zastaví ústup a R ukradne tankům staty, takže vyhraje dlouhé trady.",
     ("mid", "Mel"): "Dlouhý poke z Q, W odrazí projektily zpět a root z E chytí cíl.",
+    ("bottom", "Mel"): "Poke z Q na ADC, W odrazí jeho projektily a R popraví označené cíle.",
     ("support", "Camille"): "Hákem z E přeskočí zeď do engage a R uvězní cíl s ADC.",
 }

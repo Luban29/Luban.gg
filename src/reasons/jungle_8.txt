@@ -1,0 +1,24 @@
+# Důvody doplněné při aktualizaci 2. 12. 2026 (enemy|pick|proč)
+Briar|Zaahen|Vydrží její frenzy, W ji přitáhne a pasiv mu dá druhý život v duelu.
+Darius|Zaahen|Je silný early v duelu a pasiv mu dá druhý život, když ho Darius stackne.
+Ekko|Ivern|Rychlý clear bez boje a Daisy s rootem ho chytí, když přijde do kempu.
+Ezreal|Graves|Ezreal v jungli nemá duel a Graves ho zblízka rozstřílí brokovnicí.
+Garen|Jarvan IV|Je silný early, gankuje dřív a combo E+Q Garena chytí před spinem.
+Graves|Evelynn|Graves ji nevidí a Evelynn ho z neviditelnosti bursne, když je sám.
+Kindred|Sejuani|Vydrží jejich kiting a stun z R je chytí v skirmishi.
+Mordekaiser|Ekko|Mobilita mu dá uhnout z E a R ho vrátí zpět, když ho Mordekaiser uvězní.
+Nasus|Jarvan IV|Nasus clearuje pomalu a Jarvan ho early invaduje a gankuje dřív.
+Neeko|Wukong|Klon ji zmate a knockup z R ji chytí, její burst ho v souboji nezabije.
+Nidalee|Rammus|Armor z W tlumí její oštěpy a taunt ji v duelu zastaví.
+Nunu & Willump|Xin Zhao|Je silný early a vyhraje každý souboj u objektivů.
+Olaf|Lillia|Rychlý clear a pasiv ji drží daleko od jeho all-inu, Olaf ji nedohoní.
+Ornn|Lee Sin|Ornn clearuje pomalu a Lee Sin ho early invaduje a gankuje.
+Pantheon|Kindred|Kituje ho a Lamb's Respite mu nedovolí ji zabít při all-inu.
+Rek'Sai|Taliyah|Rychlejší clear a ganky a zeď ji odřízne v tunelu.
+Rengar|Warwick|Vydrží jeho burst, sustain ho drží v duelu a R ho chytí.
+Sylas|Elise|Je silná early a cocoon ho chytí dřív, než se stihne léčit.
+Teemo|Zed|Teemo v jungli nemá únik a Zed ho přes stín bursne.
+Twitch|Kayn|Twitch v jungli prohraje duel a Kayn ho skrz zdi dostihne.
+Udyr|Elise|Udyr nemá range a Elise ho cocoonem chytí a v pavoučí formě rozseká.
+Volibear|Wukong|Klon ho zmate a knockup z R ho zastaví, vyhraje skirmishe.
+Zaahen|Elise|Kituje ho a cocoon ho chytí, pasiv mu nepomůže proti burstu na dálku.

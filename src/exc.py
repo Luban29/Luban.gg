@@ -106,6 +106,11 @@ EXC = {
         ("Blitzcrank", "Hookne ADC, který se nemá jak bránit."),
         ("Nautilus", "Hookne ho a CC ho drží, ADC na supportu nevydrží."),
     ],
+    ("support", "specialist"): [
+        ("Leona", "Off-meta support nemá jak ustát její engage a na lajně ho kdykoli chytí."),
+        ("Braum", "Štít z E zastaví jeho poke a pasiv ho v trade stunne."),
+        ("Zyra", "Rostliny ho v lajně pokují a root z E chytí off-meta picka bez úniku."),
+    ],
     ("support", "bruiser"): [
         ("Braum", "Štít zastaví jeho engage a pasiv ho stunne."),
         ("Janna", "Disengage mu kazí engage."),

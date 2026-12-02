@@ -1,0 +1,30 @@
+# Důvody doplněné při aktualizaci 2. 12. 2026 (enemy|pick|proč)
+Caitlyn|Karma|Poke z Q ji přetlačí a štít z E chrání ADC před jejím pokem.
+Camille|Galio|Magic štít z W tlumí její damage a taunt ji zastaví.
+Cho'Gath|Nami|Bublina ho chytí a Nami ho v lajně pokuje.
+Elise|Maokai|Vydrží její burst a root ji chytí.
+Evelynn|Seraphine|Stun z E ji chytí a Seraphine ji v lajně pokuje.
+Ezreal|Leona|Engage ho chytí a Ezreal na supportu nemá jak se bránit.
+Fiddlesticks|Rakan|Je mobilnější a charm ho zastaví.
+Galio|Rakan|Je mobilnější a charm ho zastaví dřív, než stihne tauntnout.
+Jarvan IV|Sona|Pokuje ho a léčí ADC, Jarvan na supportu nemá sustain.
+Jhin|Yuumi|Léčí ADC a Jhin na supportu nemá jak ho zabít.
+Karma|Maokai|Vydrží její poke a root ji chytí.
+Lee Sin|Nautilus|Hook ho chytí a CC ho drží.
+Malphite|Milio|Cleanse z R zruší jeho knockup.
+Nami|Amumu|Q ji chytí a R zastaví celý tým.
+Ornn|Leona|Engage ho chytí a Leona ho v lajně přetlačí.
+Poppy|Soraka|Léčení drží ADC naživu a silence z E zastaví její engage.
+Renata Glasc|Vel'Koz|Pokuje ji z range a combo E+Q ji chytí.
+Sejuani|Leona|Engage ji chytí a Leona ji v lajně přetlačí.
+Singed|Nautilus|Hook ho chytí a CC ho drží.
+Sion|Rakan|Je mobilnější a charm ho zastaví.
+Taric|Senna|Pokuje ho z range a Taric se k ní nedostane.
+Teemo|Janna|Disengage ho drží daleko a štít chrání ADC před jeho pokem.
+Twisted Fate|Nautilus|Hook ho chytí a CC ho drží.
+Vel'Koz|Nami|Bublina ho chytí a Nami ho v lajně pokuje.
+Vi|Lulu|Polymorph ji zastaví a štít s R zachrání ADC.
+Viego|Lulu|Polymorph ho zastaví a štít s R zachrání ADC.
+Xin Zhao|Lulu|Polymorph ho zastaví a štít s R zachrání ADC.
+Yasuo|Lulu|Polymorph ho zastaví a štít s R zachrání ADC.
+Yuumi|Leona|Engage ji chytí a Leona ji v lajně přetlačí.

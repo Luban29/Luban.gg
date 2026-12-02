@@ -1,0 +1,25 @@
+# Důvody doplněné při aktualizaci 2. 12. 2026 (enemy|pick|proč)
+Aurelion Sol|Yasuo|Wind Wall zastaví jeho hvězdy i Q a skok přes miniony ho dostihne, na topu nemá únik.
+Brand|Yone|Dashe z Q a E mu uhnou ze stunu a Yone ho v all-inu rozseká dřív, než rozjede pasiv.
+Briar|Darius|Briar se do něj vrhne sama a Darius ji pullem a bleedem v dlouhém tradu rozloží.
+Caitlyn|Jayce|Ranged forma ji přepokuje z Q a v melee formě ji skokem dostihne, když přijde blíž.
+Cassiopeia|Olaf|R ho zbaví všech slowů i stunu a Olaf ji zblízka rozseká.
+Fiddlesticks|Olaf|R ho chrání před fearem a Olaf ho v lajně přetlačí true damagem z E.
+Ivern|Sion|Ivern na topu nemá damage a Sion ho v dlouhé lajně přefarmí a přeroste.
+Karma|Malphite|Armor a štít z pasivu tlumí její poke a R ji chytí, když se přiblíží.
+Karthus|Fiora|Karthus nemá únik a Fiora ho zblízka rozseká, W odrazí jeho root.
+Kayn|Garen|Spin z E a silence z Q ho v lajně přetlačí a R ho popraví.
+Locke|Renekton|Renekton je silný early a W stun zastaví jeho combo dřív, než ho stihne označit.
+Naafiri|Irelia|Irelia ji přes miniony dostihne a v dlouhém tradu ji i se psy rozseká.
+Neeko|Dr. Mundo|Velké HP vydrží její burst a Mundo ji pak v dlouhé lajně přefarmí.
+Rek'Sai|Renekton|Je silný early a W stun ji zastaví, Rek'Sai na topu nemá jak vyhrát trade.
+Renekton|Teemo|Blind z Q mu vezme trade a Teemo ho z range pokuje, Renekton se k němu nedostane.
+Rumble|Kayle|Vydrží jeho early tlak a od levelu 6 ho z range přeroste.
+Swain|Gwen|Magic damage a W mlha ji chrání před jeho pullem a Gwen ho v dlouhém tradu rozseká.
+Syndra|Yasuo|Wind Wall zastaví její Q i E a Yasuo ji přes miniony dostihne.
+Trundle|Quinn|Kituje ho z range a E ho odhodí, Trundle se k ní nedostane.
+Vel'Koz|Yone|Dashe z Q a E mu uhnou ze skillshotů a Yone ho zblízka rozseká.
+Vi|Sion|Velké HP vydrží její all-in a Sion ji pak v lajně přefarmí a přeroste.
+Viego|Camille|Je silnější v duelu, true damage z Q ho rozseká a hookem mu uteče.
+Xin Zhao|Jax|Counter Strike z E zablokuje jeho autoattacky a stun ho zastaví.
+Zilean|Gangplank|Zilean na topu nemá damage a Gangplank ho pokuje z Q a v lajně přefarmí.

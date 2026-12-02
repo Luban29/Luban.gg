@@ -1,0 +1,39 @@
+# Důvody doplněné při aktualizaci 2. 12. 2026 (enemy|pick|proč)
+Ahri|Annie|Stun z pasivu ji chytí, Ahri nemá jak uhnout z jejího burstu.
+Annie|Diana|Dash z R ji dostihne a štít z W pohltí její burst.
+Brand|Xerath|Má delší range a Brand se k němu nedostane, Xerath ho přepokuje.
+Camille|Ahri|Charm ji zastaví a Ahri jí uteče přes R, Camille na midu nemá jak vyhrát.
+Corki|Xerath|Má delší range a Corkiho přepokuje, z dálky ho stunne.
+Dr. Mundo|Yone|Má damage na tanky a dashe mu uhnou z jeho Q.
+Ekko|Talon|Je silnější v lajně a roamuje, Ekko mu nestačí.
+Elise|Syndra|Má delší range a E stun ji chytí, když se vrhne s cocoonem.
+Fiddlesticks|Ahri|Charm ho chytí a Ahri mu uteče z R, fear ji nezastaví v čase.
+Gwen|Ahri|Kituje ji a charm ji zastaví dřív, než se k ní dostane.
+Jax|Galio|Magic štít z W tlumí jeho damage a taunt ho zastaví.
+Jayce|Malzahar|Pasivní štít pohltí jeho poke a R ho chytí.
+Kai'Sa|Fizz|Uhne její R přes E a bursne ji, když je sama.
+Karthus|Yone|Dashe ho dostihnou a Yone ho zblízka rozseká, Karthus nemá únik.
+Kassadin|Akshan|Je silný early a trestá ho, než se Kassadin rozjede.
+Kayle|Vladimir|Je silnější v lajně a léčí se, Kayle ho early neporazí.
+Kled|Ekko|Je mobilnější a R ho vrátí, když ho Kled chytí.
+K'Sante|Yasuo|Wind Wall zastaví jeho Q a Yasuo ho rozseká, K'Sante na midu nemá damage.
+Lee Sin|Akali|Shroud ji schová před jeho Q a Akali ho v lajně přetlačí.
+Lucian|Vladimir|Bazén mu uhne z burstu a léčení ho drží v lajně.
+Lux|Vladimir|Bazén jí uhne z rootu a léčení ho drží v lajně.
+Malzahar|Ekko|Je mobilnější a R ho vrátí, když ho Malzahar chytí.
+Miss Fortune|Viktor|Má delší range a Viktor ji přepokuje, nemá únik.
+Neeko|Zoe|Má delší range a bubble z E ji chytí.
+Nocturne|Twisted Fate|Má gold kartu na stun a R mu dává globální tlak.
+Nunu & Willump|Lissandra|Zmrazí ho a R ho zastaví.
+Renekton|Sylas|Je silnější v lajně a léčí se.
+Sett|Hwei|Kituje ho z range a fear z E ho zastaví.
+Smolder|Locke|Bursne ho, když je sám, Smolder nemá únik.
+Talon|Vel'Koz|Kituje ho a combo E+Q ho chytí.
+Twisted Fate|Yasuo|Wind Wall zastaví jeho karty a Yasuo ho rozseká.
+Urgot|Zed|Je mobilnější a Urgot ho nechytí.
+Vel'Koz|Ekko|Je mobilnější a R ho vrátí z jeho combo.
+Xerath|Fizz|Uhne jeho skillshotům přes E a bursne ho.
+Yasuo|Annie|Stun z pasivu ho chytí a Annie ho bursne.
+Zac|Ahri|Charm ho zastaví a Ahri mu uteče přes R.
+Ziggs|Vladimir|Bazén mu uhne z poke a léčení ho drží v lajně.
+Zilean|Zed|Je mobilnější a Zed ho bursne přes stín.
