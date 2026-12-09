@@ -1,0 +1,28 @@
+# Důvody doplněné při aktualizaci 9. 12. 2026 (enemy|pick|proč)
+Ahri|Nami|Bubble z Q ji trestá, když skočí, a Nami s ADC vyhraje dlouhé trady.
+Amumu|Janna|Tornádo z Q ho zastaví při skoku a R ho odhodí z teamfightu.
+Annie|Soraka|Soraka vyléčí její burst a umlčení z E ji zastaví.
+Camille|Taric|E ji stunne, když skočí, a štít z W ochrání ADC.
+Fiddlesticks|Zilean|Bomby ho zastaví při vstupu a R zachrání ADC z jeho ultu.
+Gragas|Blitzcrank|Blitzcrank ho hookne na pozici a s ADC ho zabije dřív, než použije E.
+Janna|Sona|Sona ji v lajně přepokuje aurou a Janna nemá jak trestat.
+Jarvan IV|Senna|Senna ho pokuje z dálky a W root ho zastaví po skoku.
+Jhin|Lulu|Štít ochrání ADC před jeho burstem a polymorph ho zastaví.
+Kayle|Nami|Nami ji v early trestá bubble a E, Kayle do šestky v lajně nic nezmůže.
+Lee Sin|Nami|Bubble ho chytí po skoku z Q a heal z W vrátí jeho poke.
+Malphite|Leona|Leona má víc CC v lajně a trestá ho dřív, než dosáhne levelu 6.
+Mel|Vel'Koz|Vel'Koz ji přepokuje z větší dálky a knockup z E ji trestá, když přijde blíž.
+Nasus|Alistar|Alistar ho trestá combem W+Q a Nasus v lajně nemá jak stackovat.
+Nunu & Willump|Nami|Bubble je zastaví při vstupu a heal z W zachrání ADC z jejich comba.
+Ornn|Nautilus|Hook a stun mu dávají engage dřív, než se Ornn dostane blíž.
+Pantheon|Renata Glasc|R ho obrátí proti vlastnímu týmu a W zachrání ADC po jeho skoku.
+Poppy|Sona|Sona ji přepokuje aurou a R ji zastaví při vstupu.
+Quinn|Lulu|Polymorph ji zastaví a štít ochrání ADC před jejím burstem.
+Singed|Lulu|Polymorph ho zastaví, když běží s jedem, a Lulu ho pokuje z dálky.
+Syndra|Blitzcrank|Blitzcrank ji hookne mimo vlnu a Syndra nemá únik.
+Trundle|Thresh|Hook ho chytí a lucerna zachrání ADC, když Trundle vstoupí.
+Twisted Fate|Rakan|Rakan ho rychle dostihne a charm z R ho zastaví dřív, než hodí kartu.
+Vex|Lulu|Štít ochrání ADC před jejím burstem a polymorph ji zastaví.
+Yasuo|Blitzcrank|Hook ho chytí, když nemá Wind Wall, a knockup z E ho zastaví.
+Zilean|Nami|Nami ho přetraduje bubble a healem a Zilean nemá jak ochránit ADC.
+Zoe|Leona|Leona ji rychle engageuje a stun z Q ji chytí dřív, než uhne.

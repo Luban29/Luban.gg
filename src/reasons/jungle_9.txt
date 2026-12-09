@@ -1,0 +1,26 @@
+# Důvody doplněné při aktualizaci 9. 12. 2026 (enemy|pick|proč)
+Aatrox|Wukong|Klon z W ho zmate a uhne jeho Q, Wukong má rychlejší ganky a R ho vyhodí.
+Amumu|Sion|Sion je v early skirmishi odolnější a v teamfightu má vlastní engage.
+Briar|Sion|Briar se do Siona vrhne sama a jeho HP se štítem z W ji bez healu nechají vyhořet.
+Camille|Kindred|Kindred ji kituje z range a R ji zachrání z jejího all-inu.
+Darius|Sion|Štít z W pohltí jeho bleed a stun z Q ho zastaví dřív, než naskládá stacky.
+Diana|Gwen|Mlha z W zablokuje její combo a Gwen ji v delším duelu rozseká.
+Elise|Sion|Sion vydrží její early burst a v teamfightu je mnohem odolnější.
+Ezreal|Viego|Viego ho v lese chytí, Ezreal nemá v duelu damage a Viego si po zabití vezme jeho tělo.
+Graves|Dr. Mundo|Regenerace z R ignoruje jeho early burst a sekáčky z Q ho pokují ještě před soubojem.
+Hecarim|Sion|Stun z Q ho zastaví při vstupu a Sionovo HP vydrží Hecarimův engage.
+Jarvan IV|Cho'Gath|Q a W ho zastaví v combu a R exekuce trestá jeho dive.
+Kha'Zix|Sion|Sion je moc odolný na jeho burst a štít z W pohltí skok.
+Mordekaiser|Bel'Veth|Rychlé útoky ji v R duelu drží a mobilita jí dovolí uhnout jeho Q a E.
+Morgana|Naafiri|Morgana nemá v lese únik, Naafiri ji se psy rozseká dřív, než ji chytí Q.
+Nasus|Lee Sin|Lee Sin ho v early trestá invadem a ganky, Nasus bez stacků nic nezmůže.
+Nidalee|Sion|Sion vydrží její oštěpy a v teamfightu engageuje, Nidalee na něj nemá damage.
+Nocturne|Sion|Sion vydrží jeho dive po R a stun z Q ho zastaví.
+Poppy|Jarvan IV|Jarvan má silnější early ganky a R ji uzavře v kleci.
+Riven|Graves|Brokovnice ji trestá na blízko a dash z E mu dá odstup od jejího comba.
+Shaco|Sion|Sion je moc odolný na jeho burst a krabice ho nezastaví.
+Teemo|Zac|Skok z E ho dostihne z velké dálky a Teemo nemá žádný únik.
+Twitch|Jarvan IV|Combo E+Q ho chytí i po neviditelnosti a R ho uzavře bez úniku.
+Volibear|Ekko|Ekko ho kituje, stun z W ho zastaví a R ho vrátí z jeho all-inu.
+Wukong|Sion|Sion vydrží jeho burst i R a stun z Q ho chytí, když vyleze z klonu.
+Xin Zhao|Sion|Štít z W vydrží jeho early duel a stun z Q přeruší all-in.

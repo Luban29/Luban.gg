@@ -20,37 +20,68 @@ async function json(url) {
   }
   throw err;
 }
-P.qd = function (j) {
-  const objs = j._objs, memo = new Map();
-  function res(id) {
-    if (typeof id !== "string") return id;
-    const i = parseInt(id, 36);
-    if (memo.has(i)) return memo.get(i);
-    const v = objs[i];
-    let out;
-    if (Array.isArray(v)) { out = []; memo.set(i, out); for (const x of v) out.push(res(x)); return out; }
-    if (v && typeof v === "object") { out = {}; memo.set(i, out); for (const k in v) out[k] = res(v[k]); return out; }
-    if (typeof v === "string" && v.length && v.charCodeAt(0) < 32) {
-      const c = v.charCodeAt(0);
-      out = c === 1 ? undefined : (c >= 0x10 && c <= 0x12) ? res(v.slice(1).split(" ")[0]) : v;
-    } else out = v;
-    memo.set(i, out);
-    return out;
-  }
-  return res(j._entry);
-};
 P.fnv = s => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16); };
 P.put = (name, s) => { P.xfer[name] = s; return {name, len: s.length, fnv: P.fnv(s), chunks: Math.ceil(s.length / CHUNK)}; };
 P.get = (name, i) => "CHUNK|" + name + "|" + i + "|" + P.xfer[name].slice(i * CHUNK, (i + 1) * CHUNK) + "|END";
 P.status = () => P.job && {job: P.job.name, done: P.job.done, total: P.job.total, finished: !!P.job.t1,
   secs: Math.round(((P.job.t1 || Date.now()) - P.job.t0) / 1000), errors: P.job.errs.length, firstErrors: P.job.errs.slice(0, 5)};
+// pros.lol runs Qwik 2 (since 12/2026): route data comes from q-loader-<id>.<manifestHash>.json in Qwik 2 serialization.
+// The loader ids and the manifest hash change with every pros.lol deploy, P.meta() reads them from the page.
+P.qj = function (j) {             // Qwik 2 serialization: flat list of [type, value] roots, root 0 is the result
+  const C = [undefined, null, true, false, "", undefined, undefined, undefined, undefined, undefined, NaN, Infinity, -Infinity];
+  const memo = new Map();
+  function root(v) {
+    if (memo.has(v)) return memo.get(v);
+    let t = j[2 * v], x = j[2 * v + 1], r;
+    if (t === 1 && typeof x === "string") {   // path into another root: "root i j ..." (indexes of [type, value] pairs)
+      const p = x.split(" ").map(Number);
+      let tt = j[2 * p[0]], xx = j[2 * p[0] + 1];
+      for (const k of p.slice(1)) { const nt = xx[2 * k], nx = xx[2 * k + 1]; tt = nt; xx = nx; }
+      r = dec(tt, xx);
+    } else r = dec(t, x);
+    memo.set(v, r);
+    return r;
+  }
+  function dec(t, v) {
+    if (t === 0) return v;
+    if (t === 1) return root(v);
+    if (t === 3) return C[v];
+    if (t === 4) { const a = []; for (let i = 0; i + 1 < v.length; i += 2) a.push(dec(v[i], v[i + 1])); return a; }
+    if (t === 5) { const o = {}; for (let i = 0; i + 3 < v.length; i += 4) o[dec(v[i], v[i + 1])] = dec(v[i + 2], v[i + 3]); return o; }
+    throw new Error("unknown Qwik type " + t);
+  }
+  return dec(j[0], j[1]);
+};
+P.loaders = async () => {
+  const r = await fetch("/champion/aatrox/probuilds/?lane=top");
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  const h = await r.text();
+  const hash = (h.match(/q:manifest-hash="([^"]+)"/) || [])[1];
+  const st = JSON.parse(new DOMParser().parseFromString(h, "text/html").querySelector('script[type="qwik/state"]').textContent);
+  const raw = JSON.stringify(st);
+  const lp = (raw.match(/"loaderPaths",5,\[([^\]]*)\]/) || [])[1];
+  if (!hash || !lp) throw new Error("pros.lol page format changed (no manifest hash or loaderPaths)");
+  const pairs = JSON.parse("[" + lp + "]"), ids = [];
+  for (let i = 0; i + 1 < pairs.length; i += 4) {   // keys of loaderPaths = loader ids (inline or root refs)
+    const t = pairs[i], v = pairs[i + 1];
+    ids.push(t === 0 ? v : st[2 * v + 1]);
+  }
+  P.hash = hash; P.ids = ids;
+  return {hash, ids};
+};
 P.meta = async () => {
-  const d = P.qd(await json("/champion/aatrox/probuilds/q-data.json?lane=top"));
-  const g = Object.values(d.loaders).find(v => v && v.champ && v.champPath);
+  await P.loaders();
+  let g = null;
+  for (const id of P.ids) {
+    const d = P.qj(await json(`/champion/aatrox/probuilds/q-loader-${id}.${P.hash}.json?lane=top`)).d;
+    if (d && d.champ && d.champPath) { g = d; P.gid = id; } else P.pid = id;
+  }
+  if (!g) throw new Error("pros.lol: champion list not found");
+  if (!P.pid) throw new Error("pros.lol: probuilds loader not found");
   P.champ = g.champ;               // champion id -> name
   P.slug = {};                     // name -> pros.lol slug (nunu, renata, wukong, ...)
   for (const id in g.champ) P.slug[g.champ[id]] = g.champPath[id];
-  return {champions: Object.keys(g.champ).length, patch: g.patch};
+  return {champions: Object.keys(g.champ).length, patch: g.patch, hash: P.hash, loader: P.pid};
 };
 const clean = s => String(s == null ? "" : s).replace(/[,|\t\n]/g, " ").trim();
 P.run = queue => {
@@ -63,8 +94,7 @@ P.run = queue => {
       try {
         const slug = P.slug[n];
         if (!slug) throw new Error("unknown champion");
-        const d = P.qd(await json(`/champion/${slug}/probuilds/q-data.json?lane=${lane}`));
-        const D = (Object.values(d.loaders).find(v => v && v.data) || {}).data || {};
+        const D = (P.qj(await json(`/champion/${slug}/probuilds/q-loader-${P.pid}.${P.hash}.json?lane=${lane}`)).d || {}).data || {};
         const ms = D.matches || [];
         if (!D.count) { pro[n + "|" + lane] = "0\t0\t\t\t\t"; }
         else {

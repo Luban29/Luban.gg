@@ -1,0 +1,20 @@
+# Důvody doplněné při aktualizaci 9. 12. 2026 (enemy|pick|proč)
+Ahri|Jhin|Jhin ji pokuje z dlouhé range a W root ji trestá, když po charmu zůstane blízko.
+Brand|Corki|Corki ho přetraduje raketami a valkýrou uhne z jeho stunu.
+Cassiopeia|Kai'Sa|Kai'Sa ji přeskočí, štít z R ji ochrání před stunem a v late ji přeroste.
+Cho'Gath|Jhin|Jhin ho pokuje z dálky a 4. střela trestá jeho HP stacky.
+Draven|Mel|W odrazí jeho sekery zpátky a poke ho vyžene z vlny.
+Ezreal|Karthus|Q ho trestá na farmě a R ho dobije, když ztratí HP.
+Galio|Ezreal|Ezreal ho pokuje z dálky a E mu uhne tauntu.
+Gwen|Kai'Sa|Kai'Sa ji kituje z range a W ji trestá při vstupu.
+Irelia|Jhin|Jhin ji pokuje z dálky a W root ji zastaví, když dashuje přes miniony.
+Jayce|Kai'Sa|Kai'Sa vydrží jeho poke a v all-inu ho přeroste, Jayce v late ztrácí.
+Karthus|Vayne|Tumble ho dostihne a true damage z W ho rozloží dřív, než stihne R.
+Kayle|Jhin|Jhin ji v early pokuje 4. střelou a Kayle do šestky nemá jak odpovědět.
+Lux|Twitch|Twitch se k ní dostane neviditelně a Lux z jeho all-inu nemá jak utéct.
+Mel|Sivir|Spell Shield zablokuje její poke a Sivir pushne lajnu rychleji.
+Senna|Tristana|Skok z W ji dostihne a v all-inu ji rozseká, Senna nemá únik.
+Sylas|Jhin|Jhin ho kituje z dálky a W root ho trestá, když přijde skočit.
+Veigar|Yasuo|Wind Wall zastaví jeho Q a R a dash ho přenese z klece.
+Vex|Kai'Sa|Kai'Sa vydrží její poke, štít z R jí pomůže přežít a v late ji přeroste.
+Viego|Jinx|Jinx ho kituje rychlou palbou a chompers ho chytí, když skočí.

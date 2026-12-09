@@ -1,0 +1,22 @@
+# Důvody doplněné při aktualizaci 9. 12. 2026 (enemy|pick|proč)
+Aurelion Sol|Jayce|Ranged forma ho pokuje z dálky a v melee formě ho skokem trestá, když stackuje na vlně.
+Azir|Akali|Shroud ji schová před vojáky a dashe ji dostanou k Azirovi dřív, než si udělá odstup.
+Darius|Dr. Mundo|Sekáčky z Q ho pokují z dálky a regenerace z R přežije i bleed s plnými stacky.
+Diana|Jax|E zablokuje její autoattacky a stun ji zastaví v all-inu, v dlouhém duelu Jax vyhraje.
+Ekko|Malphite|Štít z pasivu pohltí jeho combo, Q ho zpomalí a R ho chytí i po skoku z E.
+Jarvan IV|Camille|Štít z pasivu vyhrává krátké trady a E ji vytáhne z jeho klece přes zeď.
+Karma|Darius|Karma nemá na topu únik, Darius ji po pullu dožene a bleed ji v dlouhém tradu rozloží.
+Karthus|Sett|W a E ho dostanou do melee, kde Karthus nemá únik ani odolnost.
+Kassadin|Irelia|Kassadin je v early slabý, Irelia ho přes miniony dashuje a rozseká dřív, než naškáluje.
+Kayn|Gangplank|Barely a Q ho trestají z dálky, Gangplank farmí bezpečně a ve škálování ho přeroste.
+Kog'Maw|Yone|Dashe z Q a E ho rychle dostihnou a Kog'Maw na topu nemá žádný únik.
+LeBlanc|Akali|Shroud ji schová před řetězem z E a Akali ji v all-inu přeburstne.
+Locke|Yone|Dashe z Q a E mu dávají únik z jeho burstu a v dlouhém tradu ho Yone vyhraje.
+Lucian|Gangplank|Barely a Q ho pokují z dálky, Gangplank vydrží jeho early a ve škálování ho přeroste.
+Naafiri|Malphite|Armor z W tlumí AD burst jejích psů a štít z pasivu pohltí její skok.
+Nautilus|Darius|Nautilus nemá v lajně damage, Darius ho v dlouhých tradech rozloží bleedem.
+Skarner|Darius|Darius vyhrává dlouhé trady a pull z E ho trestá, kdykoli přijde blíž.
+Taliyah|Renekton|Dash z E ji na topu dostihne a W stun ji zastaví dřív, než ho odhodí.
+Udyr|Ornn|Odolný Ornn vydrží všechny jeho vstupy a knockup z E ho trestá u zdí.
+Viego|Sion|Štít z W pohltí jeho trady a stun z Q ho zastaví v all-inu.
+Zoe|Sion|HP stacky z pasivu ignorují její poke a R ho dostane k ní přes celou lajnu.

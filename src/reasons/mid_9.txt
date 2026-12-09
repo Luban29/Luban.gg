@@ -1,0 +1,22 @@
+# Důvody doplněné při aktualizaci 9. 12. 2026 (enemy|pick|proč)
+Annie|Vel'Koz|Vel'Koz ji pokuje z dálky mimo její range a Annie se k němu bez Flashe nedostane.
+Caitlyn|Yasuo|Wind Wall zastaví její autoattacky i Q a Yasuo ji přes miniony dostihne.
+Cho'Gath|Aurelion Sol|Aurelion Sol ho pokuje z dálky a bezpečně stackuje, Cho'Gath ho nedostihne.
+Garen|Yone|Q ho trestá z range, dashe mu dovolí uhnout jeho tlaku a v late ho přeroste.
+Gragas|Kassadin|Pasiv mu snižuje magic damage z jeho sudů a od šestky ho Kassadin přeroste.
+Gwen|LeBlanc|LeBlanc ji pokuje z dálky a řetěz z E ji chytí dřív, než se dostane blíž.
+Heimerdinger|Ahri|Ahri má range na jeho věže, charm ho chytí a dashe z R ji dostanou ze stunu.
+Irelia|Vel'Koz|Vel'Koz ji pokuje mimo dosah minionů a knockup z E ji zastaví při dashi.
+Jhin|Yasuo|Wind Wall zastaví jeho střely i R a Yasuo ho přes miniony rychle dostihne.
+Kai'Sa|Lissandra|W ji zmrazí při skoku a R ji udrží, Kai'Sa v midu nemá únik.
+Kayle|Annie|Annie ji v early trestá stunem a burstem, Kayle do šestky nemá jak se bránit.
+Kennen|Galio|Magic štít z W tlumí jeho damage a taunt z E ho zastaví.
+Lee Sin|Katarina|Katarina ho dýkami a skoky přeskočí a v all-inu ho přeburstne.
+Malzahar|Talon|Talon ho trestá při čištění vlny a rychle roamuje, Malzahar ho nedostihne.
+Master Yi|Twisted Fate|Zlatá karta ho stunne po Q a Twisted Fate farmí bezpečně z dálky.
+Renekton|Katarina|Katarina mu dýkami uhne a v all-inu ho přeburstne dřív, než stihne stunnout.
+Rumble|Akali|Shroud ji schová před jeho plamenem a Akali ho v all-inu přeburstne.
+Sett|Akali|Akali ho kituje ze shroudu a jeho štít z W nepohltí její burst.
+Smolder|Vladimir|Vladimir ho v midu přetraduje sustainem a pool z W mu uhne skillshotům.
+Vel'Koz|Fizz|Trick z E mu uhne skillshotům a v all-inu ho Fizz rychle zabije.
+Zilean|Fizz|Fizz uhne jeho bombám a v all-inu ho přeburstne i přes R.

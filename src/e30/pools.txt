@@ -1,46 +1,46 @@
-top	Aatrox:6.29:51.66,Akali:3.63:50.97,Ambessa:4.32:49.58,Camille:4.61:52.28,Cho'Gath:2.84:52.26,Darius:7.24:53,Dr. Mundo:3.49:52.02,Fiora:4.28:52.41,Gangplank:4.95:52.58,Garen:6.62:52.85,Gnar:4.32:50.5,Gragas:2.41:51.25,Gwen:2.84:52.03,Heimerdinger:1.15:51.89,Illaoi:2.57:52.51,Irelia:4.49:52.21,Jax:6.42:50.97,Jayce:5.65:49.29,Kayle:2.79:53.79,Kennen:1.9:51.69,Kled:1.75:52.92,K'Sante:4.31:47.81,Malphite:6.87:53.22,Mordekaiser:5.11:52.43,Nasus:3.26:52.39,Olaf:3.32:51.84,Ornn:3.92:52.98,Pantheon:3.51:52.02,Poppy:0.99:52.78,Quinn:0.87:53.13,Renekton:6.24:51.21,Riven:2.48:51.32,Rumble:1.66:48.89,Sett:5.68:52.5,Shen:3.45:52.69,Singed:2.14:53.54,Sion:3.81:52.39,Sylas:1.16:51.02,Tahm Kench:1.75:52.25,Teemo:3.71:52.92,Trundle:1.68:50.98,Tryndamere:2.8:52.28,Urgot:2.18:52.4,Vayne:1.6:50.14,Vladimir:1.22:51.04,Volibear:3.76:51.05,Warwick:1.38:53.21,Yasuo:3.16:50.28,Yone:7.21:50.91,Yorick:2.75:50.86,Zaahen:3.5:52.44
-jungle	Amumu:1.86:53,Bel'Veth:2.71:53.27,Briar:4.09:53.62,Cho'Gath:5.1:53.74,Darius:1.17:53.64,Diana:3.27:51.41,Ekko:4.47:52.4,Elise:2.81:52.56,Evelynn:3.25:52.37,Fiddlesticks:1.83:52.72,Graves:7.34:51.18,Hecarim:5.11:51.35,Ivern:0.96:53.19,Jarvan IV:8:51.65,Jayce:3.36:47.36,Karthus:1.38:50.57,Kayn:6.48:52.02,Kha'Zix:5.88:51.26,Kindred:2.61:52.45,Lee Sin:12.93:49.99,Lillia:4.94:53.88,Master Yi:5.47:52.44,Naafiri:4.67:52.15,Nidalee:2.41:51.88,Nocturne:4.14:51.14,Nunu & Willump:2.06:52.45,Pantheon:1.03:49.66,Qiyana:6.44:47.94,Quinn:0.9:51.06,Rammus:1.4:54.18,Rek'Sai:1.38:53.32,Rengar:3.93:49.81,Sejuani:2.25:53.34,Shaco:4.18:52.45,Shyvana:3.88:53.5,Skarner:1.11:52.47,Sylas:6.04:51.39,Taliyah:2.86:51.57,Talon:5.15:51.72,Trundle:0.78:52.87,Udyr:1.75:52.8,Vi:5.11:51.04,Viego:8.21:51.82,Warwick:2.82:53.93,Wukong:6.91:53.63,Xin Zhao:2.92:52.31,Zaahen:1.14:53.71,Zac:2.53:52.88,Zed:2.67:48.97,Zyra:1.97:53.38
-mid	Ahri:11.25:53.11,Akali:7.78:50.73,Akshan:2.26:51.85,Anivia:2.17:51.82,Annie:2.52:53.38,Aurelion Sol:1.81:52.87,Aurora:2.58:52.57,Azir:2.21:49.61,Cassiopeia:1.45:49.12,Diana:3.38:52.84,Ekko:5.37:53.92,Ezreal:1.95:44.63,Fizz:4.78:53.43,Galio:4.65:51.29,Hwei:3.6:52.75,Irelia:2.57:50.68,Kassadin:3.23:52.05,Katarina:6.18:52.97,LeBlanc:5.25:52.15,Lissandra:5.41:52.64,Locke:5.52:50.51,Lux:3.81:52.68,Malzahar:4.66:52.06,Mel:1.79:50.36,Orianna:4.89:49.02,Qiyana:2.11:50.5,Ryze:1.81:48.6,Sylas:6.52:50.26,Syndra:8.46:50.78,Taliyah:2.49:51.15,Talon:1.69:52.05,Twisted Fate:6.14:52.39,Veigar:3.15:52.9,Vel'Koz:1.26:53.36,Vex:2.8:54.03,Viktor:7.69:50.92,Vladimir:4.1:53.26,Xerath:3.97:53.03,Yasuo:7.85:51.31,Yone:7.08:51.84,Zed:7.89:51.36,Zoe:2.89:52.11
-bottom	Aphelios:5.95:51.57,Ashe:6.09:51.92,Caitlyn:11.45:50.45,Corki:4.87:51.66,Draven:3.81:51.68,Ezreal:16.68:48.19,Jhin:19.41:51.89,Jinx:10.31:53.04,Kai'Sa:22.58:51.43,Kalista:3.97:50.69,Karthus:0.58:54.71,Kog'Maw:2.36:54.39,Lucian:8.21:50.89,Mel:0.87:51.96,Miss Fortune:7.62:52.96,Nilah:1:53.68,Samira:3.55:52.13,Sivir:4.61:52.56,Smolder:5.35:53.15,Swain:1.04:54.8,Tristana:5.58:51.94,Twitch:5.1:53.24,Varus:3.19:51.24,Vayne:3.52:51.39,Viktor:1.42:52.85,Xayah:8.95:53.33,Yasuo:1.97:53.16,Yunara:11.11:51.07,Zeri:4.66:53.05,Ziggs:1.89:52.56
-support	Alistar:6.89:52.66,Amumu:0.65:53.2,Bard:4.3:50.66,Blitzcrank:7.55:52.94,Brand:2.12:51.6,Braum:5.04:53.3,Camille:1.11:48.31,Galio:1.05:52.9,Janna:4.33:52.66,Karma:7.95:49.99,Leona:8.46:53.51,Lulu:12.47:51.34,Lux:6.17:51.39,Maokai:1.85:53.17,Milio:6.2:51.96,Morgana:4.02:52.09,Nami:9.75:52.51,Nautilus:11.26:51.02,Neeko:2.08:50.62,Pantheon:3.29:49.87,Poppy:1.75:52.63,Pyke:5.65:51.12,Rakan:4.92:52.72,Rell:3.92:53.26,Renata Glasc:2.14:51.52,Senna:5.81:53.23,Seraphine:7.08:52.69,Shaco:1.09:50.15,Sona:3.53:53.11,Soraka:4.45:52.67,Swain:2.92:50.56,Sylas:1.18:49.06,Tahm Kench:2.17:51.79,Taric:1.16:53.93,Thresh:13.53:52.78,Vel'Koz:3.3:52.81,Xerath:2.74:50.96,Yuumi:5.58:49.8,Zilean:2.9:53.46,Zyra:2.64:52.88
+top	Aatrox:6.31:51.62,Akali:3.56:51.05,Ambessa:4.22:49.72,Camille:4.72:52.3,Cho'Gath:2.81:52.28,Darius:7.26:52.92,Dr. Mundo:3.5:52,Fiora:4.37:52.35,Gangplank:5:52.44,Garen:6.95:52.77,Gnar:4.36:50.64,Gragas:2.41:51.33,Gwen:2.94:51.91,Heimerdinger:1.15:51.95,Illaoi:2.53:52.46,Irelia:4.5:52.17,Jax:6.52:50.93,Jayce:5.52:49.34,Kayle:2.8:53.71,Kennen:1.9:51.71,Kled:1.76:52.89,K'Sante:4.26:47.91,Malphite:6.9:53.13,Mordekaiser:5.07:52.42,Nasus:3.13:52.26,Olaf:3.36:51.82,Ornn:3.84:52.87,Pantheon:3.39:51.96,Poppy:1.02:52.66,Quinn:0.91:52.85,Renekton:6.15:51.13,Riven:2.57:51.27,Rumble:1.57:48.87,Sett:5.53:52.47,Shen:3.37:52.52,Singed:2.17:53.39,Sion:3.75:52.3,Sylas:1.16:51.03,Tahm Kench:1.76:52.37,Teemo:3.71:52.92,Trundle:1.64:50.94,Tryndamere:2.81:52.28,Urgot:2.17:52.25,Vayne:1.66:50.18,Vladimir:1.21:51.04,Volibear:3.8:51.02,Warwick:1.41:53.33,Yasuo:3.08:50.29,Yone:7.11:50.98,Yorick:2.74:50.97,Zaahen:3.65:52.29
+jungle	Amumu:1.87:53.03,Bel'Veth:2.77:53.28,Briar:4.07:53.58,Cho'Gath:4.98:53.64,Darius:1.14:53.45,Diana:3.22:51.34,Dr. Mundo:1.03:53.08,Ekko:4.46:52.32,Elise:2.79:52.62,Evelynn:3.09:52.26,Fiddlesticks:1.81:52.49,Graves:7.44:51.24,Gwen:1.04:52.77,Hecarim:5.09:51.34,Ivern:0.99:53.04,Jarvan IV:7.88:51.82,Jayce:3.77:47.09,Karthus:1.41:50.35,Kayn:6.33:52.11,Kha'Zix:5.76:51.2,Kindred:2.7:52.42,Lee Sin:12.89:50.07,Lillia:4.99:53.84,Master Yi:5.24:52.23,Naafiri:4.79:52.15,Nidalee:2.45:51.94,Nocturne:4.06:51.03,Nunu & Willump:2.06:52.29,Qiyana:5.87:48.19,Quinn:0.88:51.12,Rammus:1.37:54.08,Rek'Sai:1.42:53.1,Rengar:3.97:49.71,Sejuani:2.23:53.14,Shaco:4.19:52.45,Shyvana:3.8:53.33,Sion:1.39:56.1,Skarner:1.14:52.33,Sylas:5.99:51.26,Taliyah:2.87:51.62,Talon:5.18:51.6,Trundle:0.72:53.06,Udyr:1.73:52.7,Vi:5.18:51.14,Viego:8.4:51.89,Warwick:2.81:53.93,Wukong:6.93:53.62,Xin Zhao:2.81:52.24,Zaahen:1.34:53.58,Zac:2.51:52.82,Zed:2.67:48.89,Zyra:1.96:53.34
+mid	Ahri:11.18:53.05,Akali:7.56:50.8,Akshan:2.3:51.86,Anivia:2.11:51.93,Annie:2.75:53.69,Aurelion Sol:1.76:53.01,Aurora:2.58:52.66,Azir:2.36:49.72,Cassiopeia:1.39:49.16,Diana:3.4:52.85,Ekko:5.55:53.91,Ezreal:3.15:44.96,Fizz:4.81:53.4,Galio:4.66:51.7,Hwei:3.62:52.6,Irelia:2.57:50.65,Kassadin:3.34:51.94,Katarina:6.13:52.95,LeBlanc:4.97:51.97,Lissandra:5.39:52.6,Locke:5.26:50.62,Lux:3.79:52.81,Malzahar:4.64:52.11,Mel:1.85:50.78,Orianna:4.7:49.17,Qiyana:2.03:50.58,Ryze:1.74:48.49,Sylas:6.48:50.26,Syndra:7.89:50.65,Taliyah:2.49:51.03,Talon:1.72:52.17,Twisted Fate:6.49:52.34,Veigar:3.13:52.73,Vel'Koz:1.27:53.39,Vex:2.73:53.96,Viktor:7.79:51.06,Vladimir:4.12:53.24,Xerath:3.96:53.04,Yasuo:7.71:51.35,Yone:7.01:51.85,Zed:7.76:51.27,Zoe:2.94:52.02
+bottom	Aphelios:5.83:51.56,Ashe:5.95:51.87,Caitlyn:11.18:50.5,Corki:5.41:51.76,Draven:3.81:51.63,Ezreal:17.2:48.28,Jhin:19.48:51.87,Jinx:9.97:52.91,Kai'Sa:22.01:51.42,Kalista:3.73:50.79,Karthus:0.59:54.71,Kog'Maw:2.38:54.47,Lucian:8.04:50.82,Mel:0.98:52.37,Miss Fortune:7.41:52.94,Nilah:1:53.45,Samira:3.57:52.05,Sivir:4.58:52.41,Smolder:5.66:53.1,Swain:1.05:54.77,Tristana:5.32:51.93,Twitch:5.23:53.2,Varus:3.1:51.24,Vayne:3.66:51.36,Viktor:1.35:52.86,Xayah:9.24:53.28,Yasuo:1.96:53.12,Yunara:10.73:51.04,Zeri:4.83:53.05,Ziggs:2.06:52.52
+support	Alistar:6.96:52.59,Amumu:0.66:53.3,Bard:4.35:50.7,Blitzcrank:7.63:52.92,Brand:2.09:51.59,Braum:5.03:53.35,Camille:1.21:48.42,Galio:1.19:53.19,Janna:4.28:52.75,Karma:7.89:50.01,Leona:8.42:53.45,Lulu:12.17:51.24,Lux:6.07:51.31,Maokai:1.84:53.29,Milio:6.02:52.04,Morgana:4:51.89,Nami:10.05:52.52,Nautilus:11.12:51.04,Neeko:2.11:50.7,Pantheon:3.3:49.86,Poppy:1.78:52.5,Pyke:5.67:51.24,Rakan:4.91:52.68,Rell:3.9:53.2,Renata Glasc:1.99:51.76,Senna:5.84:53.19,Seraphine:7.04:52.57,Shaco:1.11:50.11,Sona:3.71:53.02,Soraka:4.45:52.65,Swain:2.94:50.61,Sylas:1.21:49.24,Tahm Kench:2.16:51.79,Taric:1.18:54.14,Thresh:13.35:52.73,Vel'Koz:3.35:52.79,Xerath:2.74:50.89,Yuumi:5.64:49.8,Zilean:2.96:53.44,Zyra:2.64:52.72
 #
-bottom|adc	Karthus:53.24:30378,Swain:51.94:55775,Kog'Maw:51.37:128710,Zeri:50.48:257113,Xayah:50.21:495013,Viktor:50.42:74474
-bottom|assassin	Xayah:53.48:3186,Kai'Sa:49.57:8934,Corki:50.39:1669,Samira:50.05:1001,Kalista:49.79:1187,Smolder:49.00:1800
-bottom|bruiser	Nilah:54.81:1009,Xayah:52.21:6841,Corki:51.74:3854,Kalista:51.95:2743,Zeri:49.81:3128,Sivir:49.13:3098
+bottom|adc	Karthus:53.18:30757,Swain:51.88:55799,Kog'Maw:51.40:128765,Zeri:50.45:263610,Viktor:50.55:69826,Xayah:50.16:506021
+bottom|assassin	Xayah:53.31:3277,Corki:51.02:1870,Kai'Sa:49.16:8732,Vayne:50.75:1003,Draven:49.66:1186,Tristana:48.89:1630
+bottom|bruiser	Xayah:51.76:7044,Corki:51.64:4315,Kalista:51.82:2547,Kai'Sa:48.88:18098,Zeri:49.79:3439,Sivir:49.10:3192
 bottom|catcher	
-bottom|enchanter	Kai'Sa:48.36:2837,Jhin:48.34:2803,Lucian:49.30:1136,Ezreal:46.96:2400,Yunara:47.48:1491,Xayah:47.80:1002
-bottom|mage	Sivir:49.98:21088,Karthus:51.03:2867,Swain:50.04:4440,Zeri:48.84:17884,Smolder:48.31:21640,Kog'Maw:48.59:9217
-bottom|specialist	Jhin:50.71:1554,Kai'Sa:46.52:1709,Ezreal:44.00:1509
-bottom|tank	Kai'Sa:48.63:2336,Jhin:46.70:1820,Yunara:45.15:1072,Ezreal:43.36:1377
-jungle|adc	Zyra:52.12:6851,Sejuani:51.87:7344,Nidalee:51.30:10052,Fiddlesticks:51.56:5667,Naafiri:50.88:15744,Ivern:51.78:2955
-jungle|assassin	Rek'Sai:52.28:25522,Wukong:51.11:125089,Hecarim:50.51:98414,Rammus:50.83:24086,Bel'Veth:50.62:48167,Skarner:50.86:19689
-jungle|bruiser	Rek'Sai:51.25:34196,Wukong:50.29:170449,Elise:50.30:69849,Ivern:50.54:22639,Zaahen:50.44:29413,Zyra:50.21:47069
+bottom|enchanter	Kai'Sa:48.25:2713,Xayah:49.11:1010,Jhin:47.46:2760,Yunara:47.38:1412,Lucian:47.79:1042,Ezreal:46.50:2469
+bottom|mage	Sivir:49.71:21671,Swain:50.46:4578,Karthus:50.52:2951,Zeri:49.08:19124,Ziggs:48.98:10113,Kog'Maw:48.94:9444
+bottom|specialist	Jhin:49.06:1863,Kai'Sa:47.10:1945,Ezreal:44.46:1795
+bottom|tank	Kai'Sa:48.80:2379,Jhin:47.16:1601,Ezreal:43.91:1469
+jungle|adc	Zyra:52.17:6885,Sejuani:52.06:7469,Dr. Mundo:52.22:3407,Fiddlesticks:51.80:5751,Sion:51.97:4193,Nidalee:51.09:10314
+jungle|assassin	Sion:53.38:24181,Rek'Sai:52.22:25632,Wukong:51.19:123252,Rammus:50.98:23518,Bel'Veth:50.78:48096,Hecarim:50.51:95920
+jungle|bruiser	Sion:51.98:33051,Rek'Sai:50.97:34760,Wukong:50.21:169316,Ivern:50.53:23070,Elise:50.26:69084,Zyra:50.28:46466
 jungle|catcher	
-jungle|enchanter	Naafiri:51.36:1324,Jarvan IV:50.19:2616,Talon:49.18:1582,Lillia:48.30:1588,Kha'Zix:47.98:1784,Briar:48.41:1198
-jungle|mage	Lillia:50.40:21703,Zyra:50.55:11750,Elise:50.06:16270,Bel'Veth:49.90:15414,Briar:49.52:23479,Kindred:49.54:16168
-jungle|specialist	Zyra:57.00:2940,Kindred:55.56:3306,Nidalee:55.25:4217,Ivern:56.27:1109,Rek'Sai:55.65:1567,Rammus:55.94:1230
-jungle|tank	Lillia:51.97:39117,Zaahen:50.02:7423,Zac:49.41:15029,Shyvana:49.07:26726,Rek'Sai:49.44:7878,Trundle:49.33:8871
-mid|adc	Akshan:55.79:4261,Yasuo:54.55:15524,Annie:54.54:7023,Xerath:54.33:9486,Diana:53.77:8200,Ekko:53.51:13336
-mid|assassin	Vex:51.16:55262,Lissandra:50.09:106478,Vladimir:50.14:71855,Ekko:50.00:82014,Kassadin:50.04:51256,Diana:49.69:60779
-mid|bruiser	Annie:52.53:17666,Vex:52.42:21744,Lissandra:52.03:39302,Vladimir:51.93:31975,Taliyah:51.48:17327,Ahri:50.63:71925
+jungle|enchanter	Jarvan IV:50.68:2733,Naafiri:51.33:1461,Talon:49.59:1585,Rengar:49.54:1403,Kha'Zix:48.28:1742,Bel'Veth:48.66:1007
+jungle|mage	Lillia:50.47:21453,Gwen:50.98:5851,Elise:50.11:15890,Bel'Veth:50.08:15527,Zyra:50.21:11361,Briar:49.49:23167
+jungle|specialist	Zyra:57.30:3175,Dr. Mundo:57.67:1056,Sion:57.28:1292,Skarner:56.59:1244,Rammus:56.47:1344,Nidalee:55.13:4734
+jungle|tank	Lillia:52.06:40016,Sion:50.88:8645,Zaahen:50.23:8909,Gwen:49.56:8818,Rek'Sai:49.53:8228,Cho'Gath:48.92:26898
+mid|adc	Yasuo:55.54:18253,Annie:55.14:8748,Diana:54.72:9598,Vladimir:54.54:11863,Xerath:54.38:11143,Akshan:54.79:5273
+mid|assassin	Vex:51.01:53320,Ekko:50.20:83154,Lissandra:50.04:104283,Vladimir:50.03:70748,Galio:49.90:91988,Kassadin:49.93:52318
+mid|bruiser	Annie:52.76:18831,Lissandra:52.20:38502,Vex:52.35:21017,Vladimir:51.76:31609,Taliyah:51.69:17243,Ahri:50.61:70083
 mid|catcher	
-mid|enchanter	Yone:50.88:1081,Zed:49.75:1196,Syndra:49.03:1593,Ahri:48.64:1941,Yasuo:49.24:1054,Akali:48.55:1172
-mid|mage	Xerath:50.78:137766,Ekko:50.73:171923,Vel'Koz:50.35:41802,Katarina:50.05:188009,Hwei:49.96:119193,Fizz:49.88:154738
-mid|specialist	Vladimir:52.47:2188,Xerath:52.44:1848,Aurora:52.36:1375,Veigar:52.09:1626,Hwei:51.89:1798,Annie:52.47:1014
-mid|tank	Ahri:52.82:24480,Vel'Koz:53.90:2165,Hwei:52.86:8087,Anivia:51.64:4117,Ekko:50.78:12775,Lissandra:50.62:10888
-support|adc	Senna:56.34:3170,Blitzcrank:51.55:17362,Amumu:53.15:1255,Thresh:50.49:30812,Zilean:51.04:6779,Pyke:50.32:12383
-support|assassin	Janna:54.00:3446,Poppy:54.25:1515,Lulu:51.77:12316,Alistar:51.96:7235,Nami:51.86:8561,Milio:52.14:4952
-support|bruiser	Poppy:55.02:5087,Alistar:54.33:13857,Sona:54.66:4581,Renata Glasc:54.80:3270,Rakan:53.92:7914,Galio:55.09:1748
-support|catcher	Taric:50.80:29440,Rakan:50.51:108346,Rell:50.48:91452,Braum:50.25:133587,Alistar:50.04:167975,Zilean:50.21:56394
-support|enchanter	Blitzcrank:50.42:153295,Braum:50.24:89175,Sona:50.20:85131,Senna:50.03:129649,Zilean:50.13:63568,Rell:50.02:76056
-support|mage	Sona:51.69:28917,Janna:51.62:34404,Zilean:51.52:26006,Nami:50.97:91255,Blitzcrank:50.73:80098,Milio:50.53:56694
-support|specialist	Lulu:51.27:2009,Thresh:51.08:2222,Nami:49.96:1443,Karma:49.71:1215,Blitzcrank:49.05:1003,Nautilus:48.14:1666
-support|tank	Taric:52.79:3046,Braum:51.45:14242,Janna:51.15:10607,Soraka:50.98:10817,Rell:50.65:14504,Zilean:50.72:7147
-top|adc	Malphite:57.29:13518,Irelia:55.37:7633,Teemo:54.03:7365,Ornn:53.71:6344,Yasuo:53.32:6069,Nasus:53.22:4927
-top|assassin	Garen:52.49:12489,Kled:53.16:2607,Sion:52.16:8776,Nasus:52.29:6703,Shen:51.82:6739,Malphite:51.26:14902
-top|bruiser	Singed:50.84:74569,Malphite:50.27:211863,Kayle:50.33:94211,Quinn:50.44:27316,Warwick:50.13:50507,Camille:49.83:165609
+mid|enchanter	Yone:50.70:1065,Ahri:49.44:1968,Zed:50.13:1137,Syndra:49.32:1464,Twisted Fate:49.01:1014,Yasuo:48.79:1031
+mid|mage	Ekko:50.77:175787,Xerath:50.79:136322,Vel'Koz:50.33:41258,Aurelion Sol:50.20:55394,Katarina:49.92:184575,Fizz:49.84:153513
+mid|specialist	Hwei:52.21:1789,Vladimir:51.68:2109,Xerath:51.53:1803,Annie:52.00:1123,Ahri:49.93:5798,Diana:50.92:1563
+mid|tank	Ahri:52.76:24335,Vel'Koz:53.49:2210,Hwei:51.84:8065,Lux:51.03:6693,Twisted Fate:50.02:16395,Ekko:50.01:13120
+support|adc	Senna:56.09:3318,Blitzcrank:51.41:17613,Thresh:50.55:30702,Sona:50.71:9286,Zilean:50.85:6992,Janna:50.62:10138
+support|assassin	Janna:54.03:3420,Poppy:54.24:1558,Galio:54.43:1163,Nami:52.15:8880,Lulu:51.94:11889,Alistar:52.15:7212
+support|bruiser	Alistar:54.61:14222,Renata Glasc:55.59:2954,Poppy:54.91:5307,Rakan:54.03:7966,Janna:54.11:5777,Galio:54.88:1997
+support|catcher	Taric:51.02:29648,Rell:50.63:89864,Rakan:50.54:107311,Braum:50.36:132534,Zilean:50.27:57298,Janna:50.11:93962
+support|enchanter	Blitzcrank:50.42:154444,Braum:50.20:88280,Sona:50.07:88810,Senna:49.98:129508,Zilean:50.02:64435,Rell:49.98:75253
+support|mage	Janna:51.91:33427,Sona:51.72:30078,Zilean:51.49:26351,Nami:50.95:93683,Blitzcrank:50.62:80343,Soraka:50.64:40892
+support|specialist	Thresh:51.30:2195,Lulu:50.70:1947,Nami:49.86:1486,Blitzcrank:49.76:1035,Nautilus:48.29:1644,Karma:48.61:1084
+support|tank	Taric:52.75:3041,Braum:51.61:14029,Janna:51.09:10638,Soraka:51.04:10795,Rell:50.48:14537,Zilean:50.36:7351
+top|adc	Malphite:57.42:13839,Irelia:55.51:7755,Ornn:54.57:6460,Teemo:53.65:7377,Yasuo:53.39:6035,Nasus:52.68:4708
+top|assassin	Garen:52.21:12926,Sion:52.19:8668,Nasus:52.20:6246,Kled:52.72:2559,Camille:51.74:8893,Shen:51.81:6495
+top|bruiser	Singed:50.72:75423,Malphite:50.18:211248,Kayle:50.27:94143,Quinn:50.48:28403,Warwick:50.21:51661,Camille:49.87:168697
 top|catcher	
-top|enchanter	Yone:50.54:1199,Garen:50.34:1043,Darius:48.41:1103
-top|mage	Irelia:52.01:20772,Sion:51.93:15931,Ornn:51.06:15814,Dr. Mundo:50.72:14118,Olaf:50.50:12417,Nasus:50.30:15128
-top|specialist	Malphite:52.84:62476,Irelia:52.03:39879,Sion:51.64:29499,Ornn:51.24:26843,Dr. Mundo:50.76:21680,Kled:50.67:11246
-top|tank	Singed:52.22:22144,Gwen:50.61:47230,Kayle:50.57:35503,Sylas:50.65:25844,Shen:50.53:36748,Ornn:50.38:41791
+top|enchanter	Yone:51.00:1104,Garen:49.47:1033,Darius:49.07:1131,Malphite:47.58:1114
+top|mage	Irelia:52.09:20601,Sion:51.90:15492,Ornn:51.16:15207,Olaf:50.88:12617,Singed:50.98:7279,Dr. Mundo:50.52:14259
+top|specialist	Malphite:52.76:62394,Irelia:51.67:39833,Sion:51.32:28756,Ornn:50.85:25900,Dr. Mundo:50.50:21833,Olaf:50.35:25431
+top|tank	Singed:51.85:22177,Ornn:50.73:40563,Gwen:50.46:48049,Shen:50.46:35581,Sylas:50.51:25948,Kayle:50.39:35310
