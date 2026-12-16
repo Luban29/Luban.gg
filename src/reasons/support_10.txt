@@ -1,0 +1,23 @@
+# Důvody doplněné při aktualizaci 16. 12. 2026 (enemy|pick|proč)
+Aatrox|Nami|Bubble ho chytí a heal přečká jeho Q.
+Amumu|Renata Glasc|Bailout zachrání ADC po jeho R a Hostile Takeover otočí jeho engage.
+Anivia|Pyke|Hook ji chytí a R ji popraví na nízkém HP.
+Annie|Senna|Delší range ji pokuje a root ji zastaví před flash combem.
+Evelynn|Nami|Bubble ji chytí, jakmile vyleze z neviditelnosti, a heal přečká burst.
+Ezreal|Nami|Bubble ho chytí po skoku a E posiluje ADC v tradech.
+Galio|Rell|Engage ho chytí dřív, než skočí, a tankovost přečká taunt.
+Heimerdinger|Lulu|Polymorph ho zastaví a štít pohltí poke z věží.
+Lee Sin|Lulu|Polymorph ho zastaví, když skočí na ADC, a R zachrání ADC po kopu.
+Leona|Taric|Stun a heal přečkají její engage a R zachrání ADC.
+Lissandra|Rakan|Rychlý engage ji chytí a mobilita uhne jejímu rootu.
+Lux|Sona|Sustain přečká její poke a R ji stunne.
+Nasus|Nami|Bubble ho zastaví a heal přečká jeho trady.
+Orianna|Leona|Engage ji chytí a Orianna nemá dash, kterým by utekla.
+Pantheon|Poppy|W zastaví jeho skok a stun ho přišpendlí ke zdi.
+Qiyana|Lulu|Polymorph ji zastaví v combu a štít pohltí burst.
+Rengar|Nautilus|Hook ho chytí a CC ho drží, Rengar nemá úskok.
+Sett|Nami|Bubble ho zastaví a heal přečká jeho trady.
+Sona|Rell|Engage ji chytí a Sona nemá únik.
+Vel'Koz|Sona|Sustain přečká jeho poke a R ho stunne.
+Xerath|Taric|Heal přečká jeho poke a stun ho chytí, když přijde blíž.
+Zoe|Blitzcrank|Hook ji chytí a stáhne do vlny.

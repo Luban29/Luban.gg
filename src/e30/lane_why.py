@@ -149,6 +149,8 @@ LANE_WHY = {
     ("mid", "Ziggs"): "Pokuje z dálky a satchely ničí věže.",
     ("mid", "Zoe"): "Bublina uspí a Q z dálky dává velký damage.",
 
+    ("bottom", "Aurelion Sol"): "Stackuje hvězdy, stun z Q a v pozdní hře obrovský damage z dálky.",
+    ("bottom", "Vel'Koz"): "Dlouhý poke z Q a E a laser z R trhá tanky i ADC.",
     ("bottom", "Aphelios"): "Pět zbraní a v late game obrovský damage v teamfightu.",
     ("bottom", "Ashe"): "Autoattacky zpomalují a šíp z R dává engage na dálku.",
     ("bottom", "Caitlyn"): "Nejdelší range na botu, pasti a silný tlak v lajně.",

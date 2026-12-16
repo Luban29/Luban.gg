@@ -1,0 +1,21 @@
+# Důvody doplněné při aktualizaci 16. 12. 2026 (enemy|pick|proč)
+Aphelios|Vel'Koz|Delší range ho pokuje a Aphelios nemá dash, kterým by unikl.
+Aurora|Jhin|Delší range ji trestá a W root ji zastaví po skoku.
+Cassiopeia|Miss Fortune|Delší range a R ji trestají, Cassiopeia nemá dash.
+Ekko|Corki|Poke ho trestá z dálky a Valkyrie uteče jeho skoku.
+Irelia|Samira|W zablokuje její R a dashe s burstem ji v melee přetlačí.
+Jhin|Aurelion Sol|Pozdní škálování ho přetlačí a Jhin nemá dash, kterým by unikl stunu z Q.
+Kennen|Corki|Poke ho trestá z dálky a Valkyrie uteče z jeho R.
+Kog'Maw|Aurelion Sol|Stun z Q ho chytí a pozdní škálování ho přetlačí.
+Master Yi|Corki|Poke ho trestá z dálky a Valkyrie uteče z Alpha Striku.
+Orianna|Xayah|Featherstorm uhne její Shockwave a pírka ji rootnou.
+Qiyana|Kai'Sa|Burst z Q ji trestá v melee a štít z R přečká její combo.
+Riven|Tristana|R ji odkopne v all-inu a skok jí uteče.
+Samira|Karthus|Zeď ji zpomalí ve skocích a R ji dorazí i z druhé strany mapy.
+Singed|Xayah|Root ho zastaví ve vlně a range ho kituje.
+Taliyah|Tristana|Skok uteče jejím kamenům a range ji trestá.
+Varus|Aurelion Sol|Stun z Q ho chytí a pozdní škálování ho přetlačí.
+Vayne|Corki|Poke ji trestá z dálky dřív, než se Vayne dostane do range.
+Veigar|Vel'Koz|Delší range ho pokuje z dálky mimo dosah klece.
+Zed|Kai'Sa|Štít z R pohltí jeho burst a v dlouhém tradu ho Kai'Sa přetlačí.
+Ziggs|Zeri|Mobilita uhne jeho bombám a range ho trestá.

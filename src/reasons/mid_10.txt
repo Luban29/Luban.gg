@@ -1,0 +1,28 @@
+# Důvody doplněné při aktualizaci 16. 12. 2026 (enemy|pick|proč)
+Akali|Galio|W sníží její magic burst a taunt ji chytí i ve Shroudu.
+Ashe|Yasuo|Wind Wall chytí její šípy i Arrow a dashe přes vlnu ji dostihnou.
+Brand|Annie|Burst se stunem z pasivky ho sejme dřív, než stihne rozjet combo.
+Caitlyn|Locke|Bursne ji, jakmile vyleze z bezpečí, a R ji popraví na nízkém HP.
+Camille|Twisted Fate|Gold card ji zastaví v E combu a rychlý clear s R mu dá tempo na mapě.
+Corki|Taliyah|Kameny ho pokují a zeď z R ho odřízne od úniku i s Valkyrií.
+Diana|Galio|W sníží její magic burst a taunt ji zastaví, když skočí.
+Dr. Mundo|Vladimir|Heal z Q přečká jeho sekáčky a v pozdní hře ho Vladimir přeškáluje.
+Fizz|Vex|Pasivní fear ho zastaví po skoku a dashe Vex trestá.
+Gangplank|Vladimir|Pool uhne barrelům a heal z Q přečká jeho poke.
+Jarvan IV|Zed|Stíny uhnou jeho combu a W s E ho pokují ze vzdálenosti.
+Jax|Ahri|Charm ho zastaví ve skoku a dashe z R mu utečou.
+Jayce|Annie|Tibbers se stunem ho zastaví v melee formě a burst ho trestá za poke.
+Kai'Sa|Vladimir|Pool uhne jejímu burstu a heal z Q ji v tradu přetlačí.
+Lee Sin|Ahri|Charm ho zastaví, když skočí, a dashe z R uhnou kopu.
+Locke|Galio|Taunt ho zastaví v combu a tankovost přečká jeho burst.
+Lucian|Sylas|Sustain z W přečká jeho poke a ukradený ult otočí souboj.
+Neeko|Vladimir|Pool uhne jejímu rootu i R a heal z Q přečká burst.
+Quinn|Twisted Fate|Gold card ji chytí, rychle čistí vlnu a R mu dá tempo, když Quinn roamuje.
+Singed|Mel|Poke ho trestá z dálky a přes zpomalení se k ní těžko dostane.
+Teemo|Yone|Dashe ho dostihnou i přes blind a v melee ho Yone rozseká.
+Twitch|Yone|Dashe ho dostihnou po zviditelnění a v melee ho rychle sejme.
+Urgot|Yone|Mobilita uhne jeho E a v dlouhém tradu ho Yone přetlačí.
+Vex|Vel'Koz|Delší range ji pokuje z bezpečí, kam se její dash nedostane.
+Viktor|Kassadin|Riftwalk uhne jeho laseru a v pozdní hře ho Kassadin přeškáluje.
+Wukong|Viktor|Gravitační pole ho zastaví po skoku a laser ho pokuje dřív, než se dostane blízko.
+Zaahen|Ekko|Zpomalení ho zastaví a R vrátí Ekka z jeho all-inu.

@@ -1,0 +1,21 @@
+# Důvody doplněné při aktualizaci 16. 12. 2026 (enemy|pick|proč)
+Ekko|Camille|Štít z W ho trestá za poke a E ho dostihne i po skoku, v melee tradu ho true damage z Q přetlačí.
+Elise|Olaf|Ragnarok ho udělá imunním vůči cocoonu a v melee ji sekerami a E rozseká.
+Gragas|Garen|Q mu sebere zpomalení z R a Garen vydrží jeho poke, v dlouhém tradu ho přetlačí.
+Hwei|Yone|Dashe z Q a E mu dají cestu přes jeho poke a v melee range ho Yone rychle sejme.
+Karthus|Ambessa|Dashe ho dostihnou přes Wall of Pain a v melee ho rozseká dřív, než stihne kitovat.
+Kog'Maw|Ornn|Tankovost přečká jeho poke a R s E ho chytí v melee range, kde je bezbranný.
+Lee Sin|Yone|V dlouhém tradu ho přetlačí a E ho vrátí do bezpečí po kopu.
+Mel|Malphite|Armor a štít z pasivky pohltí její poke a R ji chytí, jakmile spálí W.
+Morgana|Yone|Dashe se vyhnou jejímu rootu a v melee ji rozseká, i když si dá Black Shield.
+Neeko|Olaf|Ragnarok ho udělá imunním vůči jejímu rootu i R a v melee ji sekerami rozseká.
+Nocturne|Garen|Q mu sebere zpomalení, W ztlumí burst a v dlouhém tradu ho Garen přetlačí.
+Rek'Sai|Sett|Štít z W pohltí její burst, E ji stunne a v dlouhém tradu ji Sett přetlačí.
+Rumble|Singed|Proxy farma ho odtáhne od vlny, kde nemá co pálit, a fling ho rozhodí v tradu.
+Shen|Aatrox|Heal z R a Q přečká jeho taunt a v dlouhém tradu ho Aatrox přetlačí.
+Sion|Riven|Dashe uhnou jeho Q a krátké trady se štítem z E ho ořežou, než zbuildí HP.
+Taliyah|Akali|Dashe ji dostanou přes zeď a Shroud ji schová před kameny, v melee ji Akali rychle sejme.
+Udyr|Kayle|Ranged autoattacky ho kitují a od levelu 11 ho Kayle přeškáluje.
+Wukong|Zaahen|Vyhraje dlouhý duel a revive mu dá druhou šanci proti jeho burstu.
+Zilean|Gragas|Body slam ho dostihne přes bomby a sudy ho pokují i z dálky.
+Zoe|Gangplank|Pomeranče mu vyčistí spánek z E a barrely ji trestají, kdykoli přijde blíž.

@@ -1,0 +1,27 @@
+# Důvody doplněné při aktualizaci 16. 12. 2026 (enemy|pick|proč)
+Aurelion Sol|Kha'Zix|Izolovaného ho v jungli rychle bursne a Aurelion mu nemá jak utéct.
+Bel'Veth|Sion|Tankovost a štít z W přečkají její autoattacky a Q stun ji zastaví v souboji.
+Brand|Kayn|Přes zdi ho rychle dostihne a Brand nemá únik z jeho burstu.
+Camille|Lee Sin|Silný early ji přetlačí na invadech a kop ji vyhodí z comba.
+Fizz|Elise|Cocoon ho chytí po E a early burst Elise je na invadech silnější.
+Garen|Viego|Vyhrává early skirmishe a Garen mu nemá jak utéct, possess mu dá druhý život v teamfightu.
+Graves|Sion|Tankovost přečká jeho brokovnici a Q stun ho chytí v jungli.
+Jarvan IV|Sion|Tankovost přečká jeho engage a v teamfightu ho Q stunne a R přejede.
+Kindred|Sion|Tankovost přečká její kitování a R ji dostihne i přes skok.
+Malphite|Sion|Tankovost přečká jeho engage a pasivka mu po smrti dá čas bojovat dál.
+Master Yi|Sion|Q stun ho zastaví v Alpha Striku a tankovost přečká jeho autoattacky.
+Naafiri|Sion|Tankovost přečká její burst i psy a Q ji stunne, když skočí.
+Nautilus|Lee Sin|Silný early ho přetlačí na invadech a kop ho rozhodí v teamfightu.
+Nidalee|Diana|Štít z W pohltí její oštěpy a jakmile se přiblíží, Diana ji bursne.
+Olaf|Sion|Tankovost přečká jeho early sílu a v pozdní hře ho Sion přeškáluje.
+Pantheon|Sion|Tankovost přečká jeho early burst a v pozdní hře ho Sion přeškáluje.
+Poppy|Shaco|Krabičky a klony ji rozhodí v jungli a izolovanou ji Shaco bursne.
+Rammus|Sion|Magic damage z E ignoruje jeho armor a v teamfightu ho Sion přetlačí.
+Rengar|Sion|Tankovost přečká jeho jednorázový burst a Q stun ho chytí po skoku.
+Taliyah|Sion|R ji dostihne přes zeď a tankovost přečká její kameny.
+Teemo|Sion|Tankovost přečká jeho blind i jedy a R ho dostihne přes houby.
+Udyr|Sion|Tankovost přečká jeho duel a v pozdní hře ho Sion přeškáluje.
+Vi|Sion|Tankovost přečká její burst z R a Q ji stunne v souboji.
+Viego|Sion|Tankovost přečká jeho autoattacky a Q stun ho zastaví v resetu.
+Warwick|Sion|Tankovost přečká jeho sustain a Q stun ho zastaví po R.
+Yone|Viego|Possess mu resetuje souboj a v duelu ho Viego přetlačí.
