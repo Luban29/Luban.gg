@@ -1,0 +1,23 @@
+# Důvody doplněné při aktualizaci 23. 12. 2026 (enemy|pick|proč)
+Ashe|Vladimir|Pool z W uhne jejímu šípu z R a v tradu ji vysaje Q.
+Camille|Akali|Shroud ji schová před hookem z E a burst ji zabije dřív, než se rozjede.
+Corki|Vladimir|Pool uhne jeho poke a v delším tradu ho Q přeléčí.
+Dr. Mundo|Hwei|Dlouhý poke ho drží daleko a Mundo se k němu nedostane.
+Elise|Yasuo|Windwall chytí její cocoon a dashe přes miniony ji dohoní.
+Gangplank|Ekko|Dashe ho dostanou přes barely a R mu vrátí jeho burst.
+Irelia|Galio|Taunt z W ji zastaví v půlce dashe a pasivní štít blokuje její damage.
+Jayce|Lux|Root z Q ho chytí a poke z E ho drží daleko.
+Kennen|Xerath|Range ho drží daleko a pokuje ho dřív, než přijde na dosah.
+Kled|Locke|Kituje ho z dálky a nenechá ho dojít na blízko.
+Lucian|Viktor|Štít z Q a zóna z W ho trestají při dashi, v late game ho přeroste.
+Lux|Fizz|E uhne jejímu rootu a burst ji zabije dřív, než stihne kouzlit.
+Malphite|Vex|Q a E mu rozbijí štít a strach z pasivu ho trestá za každý dash.
+Malzahar|Ahri|Charm ho chytí, R jí dává útěk a burst ho zabije.
+Naafiri|Diana|Psy čistí rychle a štít z W vykryje její burst.
+Rumble|Malzahar|Pasivní štít blokuje jeho poke a suppress z R ho zastaví v půlce combo.
+Sett|Ahri|Kituje ho z range a charm ho zastaví v půlce engage.
+Shen|Galio|Pushuje rychleji a na jeho R odpoví vlastním R.
+Talon|Diana|Štít z W vykryje jeho burst a na blízko ho přetlačí.
+Varus|Twisted Fate|Gold Card ho omráčí a s R má víc vlivu na mapu.
+Xin Zhao|Yone|Dash z E mu vrátí trade a v duelu ho přetlačí.
+Zilean|Mel|Odraz z W mu vrátí bomby a poke ho drží pod věží.

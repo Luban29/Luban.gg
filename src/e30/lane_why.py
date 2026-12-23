@@ -53,6 +53,7 @@ LANE_WHY = {
     ("top", "Zaahen"): "Silný early duel se sustainem, W přitáhne a pasiv mu dává druhý život.",
     ("jungle", "Zaahen"): "Silné duely v jungli se sustainem, W přitáhne cíl a pasiv mu dává druhý život.",
 
+    ("jungle", "Aatrox"): "Drain z R mu dává vyhrané duely a knock-up z Q je silný gank.",
     ("jungle", "Amumu"): "Bandáž z Q dává jistý engage a R ovládne celý teamfight.",
     ("jungle", "Bel'Veth"): "Škáluje attack speedem, vyhrává dlouhé duely a skirmishe.",
     ("jungle", "Briar"): "Silný early dive, W ji léčí a E omráčí o zeď.",
@@ -158,6 +159,7 @@ LANE_WHY = {
     ("bottom", "Draven"): "Chytané sekyry dávají obrovský early damage.",
     ("bottom", "Ezreal"): "Bezpečný poke s Q a blink z E na útěk.",
     ("mid", "Ezreal"): "Poke s Q z bezpečné vzdálenosti a blink z E na útěk před ganky.",
+    ("bottom", "Hwei"): "Dlouhý poke drží ADC pod věží a stun z E chytí každý all-in.",
     ("bottom", "Jhin"): "Čtvrtá rána krituje, W rootne a R střílí z dálky.",
     ("bottom", "Jinx"): "Škáluje, raketomet dává range a po killech zrychlí.",
     ("bottom", "Kai'Sa"): "Evoluce abilit a R jí dává dive na cíl.",

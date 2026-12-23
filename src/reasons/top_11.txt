@@ -1,0 +1,20 @@
+# Důvody doplněné při aktualizaci 23. 12. 2026 (enemy|pick|proč)
+Caitlyn|Aatrox|Q ji trestá přes vlnu, drain z R přežije její poke a když ji chytí, all-in vyhraje.
+Ezreal|Yasuo|Windwall chytí jeho Q i R a dashe přes miniony ho dostanou na blízko.
+Fizz|Zaahen|Revive z R ho drží naživu i po jeho burstu a v dlouhém tradu ho přetlačí.
+Graves|Irelia|Dashe přes vlnu ho dohoní, W utlumí jeho broky a s plným pasivem vyhraje duel.
+Gwen|Akali|Burst z dashů ji zabije dřív, než naškáluje, a shroud z W ji drží mimo její nůžky.
+Ivern|Ornn|Je odolný a Ivern ho nemá čím zabít, krátké trady s Q a E mu dávají lajnu.
+Karthus|Ornn|Tankuje jeho Q, combo Q a E ho chytí u sloupu a v lajně ho přetlačí.
+Kog'Maw|Dr. Mundo|Sekáčky z Q ho pokují a regenerace z R přežije i jeho W.
+Lee Sin|Garen|Je early odolný, Q umlčí jeho combo a v delším tradu ho přetočí.
+Lissandra|Irelia|Dashe přes miniony ji dohoní, stun z E ji chytí a na blízko ji přetlačí.
+Nocturne|Mordekaiser|Vydrží jeho burst a R ho vytáhne do Realmu, kde duel vyhraje.
+Rammus|Garen|Rammus mu nemá čím ublížit, Garen ho přefarmí a R ho popraví.
+Rengar|Zaahen|Revive z R zničí jeho burst ze skoku a v delším duelu ho přetlačí.
+Shyvana|Garen|Q ji umlčí a v early tradu ji přetlačí, pasivní regenerace ho drží v lajně.
+Tahm Kench|Zaahen|Dlouhé trady ho vyčerpají a revive z R mu nedovolí ho dorazit.
+Twisted Fate|Gangplank|Q a barely ho pokují z dálky a v late game ho přeroste.
+Vi|Malphite|Armor z W otupí její autoattacky a R ji zastaví v půlce engage.
+Viktor|Malphite|Štít z pasivu blokuje jeho poke a R ho chytí přes celou lajnu.
+Yorick|Warwick|Drain z Q ho drží v tradu proti ghoulům a R chytí Yoricka i bez Maiden.

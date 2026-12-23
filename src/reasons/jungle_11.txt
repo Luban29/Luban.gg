@@ -1,0 +1,19 @@
+# Důvody doplněné při aktualizaci 23. 12. 2026 (enemy|pick|proč)
+Aatrox|Ekko|Kituje ho kolem Q a R mu vrátí trade, když Aatrox mine.
+Bel'Veth|Darius|Bleed s pěti stacky ji v duelu přetlačí a pull zastaví její útěk.
+Cho'Gath|Sion|Je early silnější v duelu a engage z R mu dává lepší teamfight.
+Diana|Rek'Sai|Tunely a knock-up z W ji trestají při invadu, early je Rek'Sai silnější.
+Ivern|Zyra|Clearuje rychleji a rostliny trestají jeho pomalý gank.
+Jarvan IV|Zaahen|Revive z R přežije jeho combo a v duelu ho přetlačí.
+Jayce|Sion|Vydrží jeho poke a engage z R ho dostane do teamfightu.
+Karthus|Aatrox|Invaduje ho early, drain ho drží v duelu a Karthus nemá útěk.
+Kindred|Ivern|Clearuje bezpečně z keříků a štít z E vykryje každý trade s Kindred.
+Neeko|Nocturne|Fear z E zastaví její engage a R přiletí k její lince dřív.
+Nidalee|Sejuani|Je odolná, Nidalee jí skoro neublíží a stun z R ji chytí.
+Nunu & Willump|Jarvan IV|Je silný early a combo E a Q ho chytí dřív, než se koule rozjede.
+Rek'Sai|Sion|Vydrží její early burst a engage z R přetlačí teamfight.
+Trundle|Fiddlesticks|Fear z Q zastaví jeho duel a drain z W mu vysaje víc, než Trundle ukradne.
+Yone|Sylas|Ukradne mu R a v duelu ho drain z W udrží.
+Yorick|Wukong|Q a R rychle zabijí ghouly a v duelu ho přetlačí.
+Zaahen|Rek'Sai|Je silná early a invadem mu bere kempy dřív, než se rozjede.
+Zyra|Shyvana|Clearuje rychle, E spálí rostliny a v dračí formě ji dohoní.

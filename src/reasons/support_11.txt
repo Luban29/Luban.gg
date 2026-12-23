@@ -1,0 +1,20 @@
+# Důvody doplněné při aktualizaci 23. 12. 2026 (enemy|pick|proč)
+Aatrox|Leona|Engage z E a stun ho chytí a ADC ho zabije dřív, než se vyléčí.
+Amumu|Alistar|Headbutt přeruší jeho engage a R tankuje jeho combo.
+Anivia|Janna|Štít z E vykryje její poke a tornádo ji trestá v lajně.
+Cho'Gath|Thresh|Hook ho chytí a lucerna zachrání ADC před jeho knock-upem.
+Gragas|Milio|Štíty drží ADC v tradu a R očistí jeho knock-up.
+Ivern|Milio|Štíty a heal přetlačí jeho trady a R očistí root.
+Katarina|Thresh|Flay ji zastaví v půlce R a hook ji chytí.
+Kennen|Alistar|Headbutt ho odhodí z R a tankuje jeho burst.
+K'Sante|Nautilus|Hook a root ho chytí dřív, než se rozjede, R ho zastaví.
+Lissandra|Blitzcrank|Hook ji chytí a ADC ji zabije dřív, než se zmrazí.
+Master Yi|Karma|Štít a zpomalení ho kitují a root z W ho zastaví.
+Nami|Braum|Štít z E blokuje její bublinu a se stacky pasivu vyhraje trady.
+Pantheon|Rell|Tankuje jeho burst a engage z W s R ho zastaví.
+Qiyana|Nami|Bublina ji chytí a heal drží ADC v tradu.
+Renata Glasc|Taric|Stun ji chytí a nesmrtelnost z R vykryje její R.
+Skarner|Leona|Silnější engage a stun ho chytí dřív, než stihne R.
+Wukong|Seraphine|Poke ho drží daleko a charm z R ho chytí.
+Zed|Nautilus|Hook a root ho chytí dřív, než stihne burst.
+Zoe|Zilean|Bomby ji pokují a revive z R zachrání ADC.

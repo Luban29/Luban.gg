@@ -1,0 +1,15 @@
+# Důvody doplněné při aktualizaci 23. 12. 2026 (enemy|pick|proč)
+Akshan|Lucian|Dash z E mu dá krátký trade s dvojitou ranou a v early ho přetlačí.
+Aurelion Sol|Hwei|Dlouhý poke ho trestá při stackování a stun z E ho chytí.
+Darius|Jhin|Kituje ho z range a root z W ho zastaví dřív, než dojde.
+Heimerdinger|Miss Fortune|Q a R zničí jeho věžičky z dálky a v tradu ho přetlačí.
+Irelia|Kalista|Skoky ji drží mimo dosah a rend z E ji trestá za každý dash.
+Katarina|Corki|Kituje ji z range a W mu dává útěk z jejího R.
+Mel|Viktor|Stun z W ji chytí a v late game ji přeroste.
+Riven|Xayah|Root z pírek ji zastaví a R uhne jejímu all-inu.
+Senna|Corki|Poke z Q a R ji trestá, když sbírá duše, a v tradu ji přetlačí.
+Veigar|Hwei|Dlouhý poke ho drží daleko a jeho klec obejde.
+Vel'Koz|Zeri|Mobilita ji drží mimo jeho kouzla a na blízku ho přetlačí.
+Viktor|Vel'Koz|Delší range ho pokuje a R ho rozbije v teamfightu.
+Xayah|Hwei|Poke ji drží pod věží a stun ji chytí, když nemá R.
+Zeri|Viktor|Pole z W ji zpomalí a laser ji trestá, když běží po zdech.
